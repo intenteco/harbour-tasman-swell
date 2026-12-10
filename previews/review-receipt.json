@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      18.850000381469727,
+      4.167600154876709,
+      18.850000381469727
+    ],
+    "bounds_min": [
+      -18.850000381469727,
+      0.0,
+      -18.850000381469727
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 75.46285247802734,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      2.0838000774383545,
+      0.0
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 24,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 75.46285247802734,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 2988,
+    "vertex_count": 1508,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 52288,
+    "path": "\\\\?\\C:\\github\\eco-intent\\harbour-tasman-swell\\dist\\harbour-tasman-swell.10d",
+    "sha256": "e2f24d938cb9256204194dcbf6dc3add90eea9cb81857bce491153fa184c43b0"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 308053,
+      "camera_distance_applied": 75.46285247802734,
+      "camera_distance_requested": 75.46285247802734,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        2.0838000774383545,
+        0.0
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "cdc04c56733072b3230136649abc365ca5306dab71493d77ff011fa3455794bc",
+      "width": 2048
+    },
+    {
+      "bytes": 174615,
+      "camera_distance_applied": 75.46285247802734,
+      "camera_distance_requested": 75.46285247802734,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        2.0838000774383545,
+        0.0
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "8bce3216bc07ff960b346c73a15dc2e2969ebb4ecc99bbbb2ea37d934d04cf49",
+      "width": 2048
+    },
+    {
+      "bytes": 156534,
+      "camera_distance_applied": 75.46285247802734,
+      "camera_distance_requested": 75.46285247802734,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        2.0838000774383545,
+        0.0
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "c517fcb32409135593da4d6e32271098fcfbe43b5f9bb126a14c12771abfbb3e",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-10",
+  "slug": "harbour-tasman-swell",
+  "inspected_by_generator": false
+}
