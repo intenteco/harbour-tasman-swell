@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/hydrology/harbour-tasman-swell",
+  "@id": "https://ns.civics.au/ecopunk/entity/hydrology/harbour-tasman-swell",
   "slug": "harbour-tasman-swell",
   "title": "Harbour and Tasman Swell",
   "source_repo": "eco-intent",

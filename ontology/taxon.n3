@@ -1,12 +1,12 @@
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix ecopunk: <https://ns.civics.au/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/hydrology/harbour-tasman-swell> a ecopunk:WaterBody ;
+<https://ns.civics.au/eco-intent/entity/hydrology/harbour-tasman-swell> a ecopunk:WaterBody ;
     dct:title "Harbour and Tasman Swell" ;
     ecopunk:biomeId "sydney-sandstone-harbour-coast" ;
-    ecopunk:hasWadeEntry <https://ecopunk.org/entity/hydrology/harbour-tasman-swell#wade-entry> ;
-    ecopunk:hasWatercraftLane <https://ecopunk.org/entity/hydrology/harbour-tasman-swell#watercraft-lane> ;
+    ecopunk:hasWadeEntry <https://ns.civics.au/eco-intent/entity/hydrology/harbour-tasman-swell#wade-entry> ;
+    ecopunk:hasWatercraftLane <https://ns.civics.au/eco-intent/entity/hydrology/harbour-tasman-swell#watercraft-lane> ;
     ecopunk:groundContact "base_y_0_skirt_1_5m" ;
     ecopunk:gridSide "17"^^xsd:integer ;
     ecopunk:authoredNotSurvey "true"^^xsd:boolean ;
