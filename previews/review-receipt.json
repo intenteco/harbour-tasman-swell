@@ -19,7 +19,7 @@
       2.0838000774383545,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 2988,
     "vertex_count": 1508,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 52288,
-    "path": "\\/?/<workspace>/eco-intent/harbour-tasman-swell/dist/harbour-tasman-swell.10d",
-    "sha256": "e2f24d938cb9256204194dcbf6dc3add90eea9cb81857bce491153fa184c43b0"
+    "bytes": 459072,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\harbour-tasman-swell\\subd\\export\\harbour-tasman-swell-pbr.10d",
+    "sha256": "f211184bba66562af1708e230b077cb89b420fe7964db69956071783963db18b"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 308053,
+      "bytes": 4805148,
       "camera_distance_applied": 75.46285247802734,
       "camera_distance_requested": 75.46285247802734,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "cdc04c56733072b3230136649abc365ca5306dab71493d77ff011fa3455794bc",
+      "sha256": "f6f43ae3aab0a128a9d0d5794825b727f3917872164f9667fb0e78713c9d3024",
       "width": 2048
     },
     {
-      "bytes": 174615,
+      "bytes": 4737415,
       "camera_distance_applied": 75.46285247802734,
       "camera_distance_requested": 75.46285247802734,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "8bce3216bc07ff960b346c73a15dc2e2969ebb4ecc99bbbb2ea37d934d04cf49",
+      "sha256": "1a8a462ffdc28ef17c2de11309d7b3420eb09acaa6bbbe801adb50e4cf0862a5",
       "width": 2048
     },
     {
-      "bytes": 156534,
+      "bytes": 4730018,
       "camera_distance_applied": 75.46285247802734,
       "camera_distance_requested": 75.46285247802734,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "c517fcb32409135593da4d6e32271098fcfbe43b5f9bb126a14c12771abfbb3e",
+      "sha256": "02d50b1e4934c9ace688c4b99a3b202b6570fd471b5ddaaf06fa9a13162158e9",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-10",
-  "slug": "harbour-tasman-swell",
-  "inspected_by_generator": false
+  ]
 }
