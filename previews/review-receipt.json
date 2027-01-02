@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 459328,
-    "path": "\\\\?\\C:\\github\\eco-intent\\harbour-tasman-swell\\dist\\harbour-tasman-swell-pbr.10d",
+    "path": "harbour-tasman-swell/dist/harbour-tasman-swell-pbr.10d",
     "sha256": "100ca0a3d637d628408d21f40ba0737bff32686426824f44b7b239dc3d64188c"
   },
   "textures": {
